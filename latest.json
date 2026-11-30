@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T15:31:37Z",
-  "scheduled_for": "2026-11-30T15:30:00Z",
+  "checked_at": "2026-11-30T16:02:02Z",
+  "scheduled_for": "2026-11-30T16:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46451307996",
+    "run_id": "46457124692",
     "late": false,
-    "late_seconds": 97,
+    "late_seconds": 122,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -87,24 +87,15 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "major_outage",
-        "summary": "2 active incident(s)",
+        "overall": "degraded",
+        "summary": "1 active incident(s)",
         "incidents": [
           {
             "id": "ps_5cb862f6c27e93ae",
-            "title": "[Origin] Origin Reads and Writes Impacted",
+            "title": "[Origin] Origin Webhooks and PR Page Impacted",
             "status": "active",
-            "impact": "critical",
+            "impact": "minor",
             "url": "https://status.x.ai/origin/ps_5cb862f6c27e93ae",
-            "started_at": "2026-11-30T15:12:35Z",
-            "updated_at": "2026-11-30T15:12:35Z"
-          },
-          {
-            "id": "ps_5cb862f6c27e93ae",
-            "title": "[Origin: Pull requests and merge queue] Origin Reads and Writes Impacted",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/origin-pull-requests/ps_5cb862f6c27e93ae",
             "started_at": "2026-11-30T15:12:35Z",
             "updated_at": "2026-11-30T15:12:35Z"
           }
@@ -115,8 +106,8 @@
   },
   "changes": {
     "any": true,
-    "summary": "Grok major outage (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-11-30T15:02:04Z",
+    "summary": "Grok degraded (was major outage)",
+    "previous_checked_at": "2026-11-30T15:31:37Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -136,15 +127,10 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": {
-          "from": "operational",
-          "to": "major_outage"
+          "from": "major_outage",
+          "to": "degraded"
         },
-        "incidents_started": [
-          {
-            "id": "ps_5cb862f6c27e93ae",
-            "title": "[Origin: Pull requests and merge queue] Origin Reads and Writes Impacted"
-          }
-        ],
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
