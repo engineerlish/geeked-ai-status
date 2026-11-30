@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T16:02:02Z",
-  "scheduled_for": "2026-11-30T16:00:00Z",
+  "checked_at": "2026-11-30T16:31:45Z",
+  "scheduled_for": "2026-11-30T16:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46457124692",
+    "run_id": "46462907577",
     "late": false,
-    "late_seconds": 122,
+    "late_seconds": 105,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -105,9 +105,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was major outage)",
-    "previous_checked_at": "2026-11-30T15:31:37Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-11-30T16:02:02Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -126,10 +126,7 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "major_outage",
-          "to": "degraded"
-        },
+        "status_changed": null,
         "incidents_started": [],
         "incidents_resolved": []
       }
