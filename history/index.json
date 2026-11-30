@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-11-30T21:31:33Z",
-  "snapshots_total": 2190,
+  "updated_at": "2026-11-30T22:02:07Z",
+  "snapshots_total": 2191,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -326,10 +326,10 @@
       "failed": 0
     },
     "2026-11-30": {
-      "snapshots": 44,
+      "snapshots": 45,
       "late": 2,
       "missed": 0,
-      "changed": 3,
+      "changed": 4,
       "failed": 0
     }
   },
@@ -1143,6 +1143,11 @@
       "checked_at": "2026-11-30T21:01:57Z",
       "path": "history/2026/11/30/2101.json",
       "summary": "Claude operational (was partial outage); Claude: 1 incident(s) resolved; ChatGPT partial outage (was operational); ChatGPT: 1 new incident(s)"
+    },
+    {
+      "checked_at": "2026-11-30T22:02:07Z",
+      "path": "history/2026/11/30/2202.json",
+      "summary": "ChatGPT operational (was partial outage); ChatGPT: 1 incident(s) resolved"
     }
   ],
   "missed": [
