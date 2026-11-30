@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30T20:31:24Z",
-  "scheduled_for": "2026-11-30T20:30:00Z",
+  "checked_at": "2026-11-30T21:01:57Z",
+  "scheduled_for": "2026-11-30T21:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46507000040",
+    "run_id": "46512345733",
     "late": false,
-    "late_seconds": 84,
+    "late_seconds": 117,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,25 +28,10 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "partial_outage",
-        "summary": "Partially Degraded Service",
-        "incidents": [
-          {
-            "id": "3vbyqgnswwxq",
-            "title": "Claude for Microsoft 365 add-in missing for some users",
-            "status": "monitoring",
-            "impact": "major",
-            "url": "https://stspg.io/ffdq2qfv8frk",
-            "started_at": "2026-11-24T00:10:40Z",
-            "updated_at": "2026-11-27T19:48:22Z"
-          }
-        ],
-        "affected_components": [
-          {
-            "name": "claude.ai",
-            "status": "degraded_performance"
-          }
-        ]
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
       }
     },
     "openai": {
@@ -65,10 +50,33 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "partial_outage",
+        "summary": "Partial System Outage",
+        "incidents": [
+          {
+            "id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+            "title": "Elevated errors in ChatGPT",
+            "status": "investigating",
+            "impact": "major",
+            "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+            "started_at": "2026-11-30T20:45:58Z",
+            "updated_at": "2026-11-30T20:47:49Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Conversations",
+            "status": "partial_outage"
+          },
+          {
+            "name": "ChatGPT Work",
+            "status": "partial_outage"
+          },
+          {
+            "name": "Voice mode",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "xai": {
@@ -105,22 +113,38 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-11-30T20:02:04Z",
+    "any": true,
+    "summary": "Claude operational (was partial outage); Claude: 1 incident(s) resolved; ChatGPT partial outage (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-11-30T20:31:24Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "partial_outage",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "3vbyqgnswwxq",
+            "title": "Claude for Microsoft 365 add-in missing for some users"
+          }
+        ]
       },
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "partial_outage"
+        },
+        "incidents_started": [
+          {
+            "id": "01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+            "title": "Elevated errors in ChatGPT"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
