@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T18:02:47Z",
-  "scheduled_for": "2026-12-01T18:00:00Z",
+  "checked_at": "2026-12-01T18:40:20Z",
+  "scheduled_for": "2026-12-01T18:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46710144507",
-    "late": false,
-    "late_seconds": 167,
+    "run_id": "46717445102",
+    "late": true,
+    "late_seconds": 620,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -50,10 +50,29 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "degraded",
+        "summary": "Partial System Degradation",
+        "incidents": [
+          {
+            "id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+            "title": "Degraded performance with Dots and Chat",
+            "status": "monitoring",
+            "impact": "minor",
+            "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+            "started_at": "2026-12-01T18:08:38Z",
+            "updated_at": "2026-12-01T18:35:47Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Conversations",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Codex in ChatGPT Desktop",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "xai": {
@@ -80,9 +99,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-01T17:35:04Z",
+    "any": true,
+    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-01T18:02:47Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -94,8 +113,16 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
+            "title": "Degraded performance with Dots and Chat"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
