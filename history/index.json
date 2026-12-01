@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-01T08:40:06Z",
-  "snapshots_total": 2211,
+  "updated_at": "2026-12-01T09:02:40Z",
+  "snapshots_total": 2212,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -333,7 +333,7 @@
       "failed": 0
     },
     "2026-12-01": {
-      "snapshots": 17,
+      "snapshots": 18,
       "late": 6,
       "missed": 1,
       "changed": 2,
