@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T18:40:20Z",
-  "scheduled_for": "2026-12-01T18:30:00Z",
+  "checked_at": "2026-12-01T19:02:29Z",
+  "scheduled_for": "2026-12-01T19:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46717445102",
-    "late": true,
-    "late_seconds": 620,
+    "run_id": "46721712244",
+    "late": false,
+    "late_seconds": 149,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -99,9 +99,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
-    "previous_checked_at": "2026-12-01T18:02:47Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-01T18:40:20Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -113,16 +113,8 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "01M8SCPQM8AA90GBT7FDYV7M0Q",
-            "title": "Degraded performance with Dots and Chat"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "xai": {
