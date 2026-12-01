@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T05:02:53Z",
-  "scheduled_for": "2026-12-01T05:00:00Z",
+  "checked_at": "2026-12-01T05:38:30Z",
+  "scheduled_for": "2026-12-01T05:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46580087926",
+    "run_id": "46584428665",
     "late": false,
-    "late_seconds": 173,
+    "late_seconds": 510,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -52,7 +52,17 @@
         "error": null,
         "overall": "operational",
         "summary": "All Systems Operational",
-        "incidents": [],
+        "incidents": [
+          {
+            "id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+            "title": "Errors viewing API usage",
+            "status": "investigating",
+            "impact": "none",
+            "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+            "started_at": "2026-12-01T05:34:13Z",
+            "updated_at": "2026-12-01T05:34:13Z"
+          }
+        ],
         "affected_components": []
       }
     },
@@ -90,9 +100,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-01T04:39:03Z",
+    "any": true,
+    "summary": "ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-01T05:02:53Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -105,7 +115,12 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": null,
-        "incidents_started": [],
+        "incidents_started": [
+          {
+            "id": "01M8R1HB3Z8JBC95KCZCD4DBJA",
+            "title": "Errors viewing API usage"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
