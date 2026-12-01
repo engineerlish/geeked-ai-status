@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-01T14:34:36Z",
-  "scheduled_for": "2026-12-01T14:30:00Z",
+  "checked_at": "2026-12-01T15:02:53Z",
+  "scheduled_for": "2026-12-01T15:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46668944320",
+    "run_id": "46674390194",
     "late": false,
-    "late_seconds": 276,
+    "late_seconds": 173,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -50,10 +50,25 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "degraded",
+        "summary": "Partial System Degradation",
+        "incidents": [
+          {
+            "id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+            "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+            "status": "identified",
+            "impact": "minor",
+            "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+            "started_at": "2026-12-01T14:43:33Z",
+            "updated_at": "2026-12-01T14:43:33Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Conversations",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "xai": {
@@ -90,9 +105,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-01T14:02:27Z",
+    "any": true,
+    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-01T14:34:36Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -104,8 +119,16 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+            "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {

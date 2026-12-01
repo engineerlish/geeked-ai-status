@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-01T14:34:36Z",
-  "snapshots_total": 2223,
+  "updated_at": "2026-12-01T15:02:53Z",
+  "snapshots_total": 2224,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -333,10 +333,10 @@
       "failed": 0
     },
     "2026-12-01": {
-      "snapshots": 29,
+      "snapshots": 30,
       "late": 7,
       "missed": 1,
-      "changed": 2,
+      "changed": 3,
       "failed": 0
     }
   },
@@ -1165,6 +1165,11 @@
       "checked_at": "2026-12-01T06:51:02Z",
       "path": "history/2026/12/01/0651.json",
       "summary": "ChatGPT: 1 incident(s) resolved"
+    },
+    {
+      "checked_at": "2026-12-01T15:02:53Z",
+      "path": "history/2026/12/01/1502.json",
+      "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)"
     }
   ],
   "missed": [
