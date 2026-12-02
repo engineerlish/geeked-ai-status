@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T05:02:16Z",
-  "scheduled_for": "2026-12-02T05:00:00Z",
+  "checked_at": "2026-12-02T05:38:17Z",
+  "scheduled_for": "2026-12-02T05:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46814148062",
+    "run_id": "46818529383",
     "late": false,
-    "late_seconds": 136,
+    "late_seconds": 497,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,29 +28,10 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "degraded",
-        "summary": "Partially Degraded Service",
-        "incidents": [
-          {
-            "id": "fm226sc92blq",
-            "title": "Delays in the arrival of purchased Claude credits",
-            "status": "investigating",
-            "impact": "minor",
-            "url": "https://stspg.io/k6j638b4nthq",
-            "started_at": "2026-12-02T03:56:57Z",
-            "updated_at": "2026-12-02T04:36:34Z"
-          }
-        ],
-        "affected_components": [
-          {
-            "name": "claude.ai",
-            "status": "degraded_performance"
-          },
-          {
-            "name": "Claude Console (platform.claude.com)",
-            "status": "degraded_performance"
-          }
-        ]
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
       }
     },
     "openai": {
@@ -99,16 +80,24 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-02T04:39:17Z",
+    "any": true,
+    "summary": "Claude operational (was degraded); Claude: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-02T05:02:16Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "degraded",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "fm226sc92blq",
+            "title": "Delays in the arrival of purchased Claude credits"
+          }
+        ]
       },
       "openai": {
         "models_added": [],
