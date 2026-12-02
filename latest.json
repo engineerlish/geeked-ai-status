@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T03:39:19Z",
-  "scheduled_for": "2026-12-02T03:30:00Z",
+  "checked_at": "2026-12-02T04:02:54Z",
+  "scheduled_for": "2026-12-02T04:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46804141106",
+    "run_id": "46806997925",
     "late": false,
-    "late_seconds": 559,
+    "late_seconds": 174,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,10 +28,29 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "degraded",
+        "summary": "Partially Degraded Service",
+        "incidents": [
+          {
+            "id": "fm226sc92blq",
+            "title": "Degraded performance on claude.ai and platform.claude.com",
+            "status": "investigating",
+            "impact": "minor",
+            "url": "https://stspg.io/k6j638b4nthq",
+            "started_at": "2026-12-02T03:56:57Z",
+            "updated_at": "2026-12-02T03:56:57Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "claude.ai",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Claude Console (platform.claude.com)",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "openai": {
@@ -80,15 +99,23 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-02T03:02:38Z",
+    "any": true,
+    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
+    "previous_checked_at": "2026-12-02T03:39:19Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "fm226sc92blq",
+            "title": "Degraded performance on claude.ai and platform.claude.com"
+          }
+        ],
         "incidents_resolved": []
       },
       "openai": {
