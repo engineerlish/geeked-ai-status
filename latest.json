@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T04:02:54Z",
-  "scheduled_for": "2026-12-02T04:00:00Z",
+  "checked_at": "2026-12-02T04:39:17Z",
+  "scheduled_for": "2026-12-02T04:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "46806997925",
+    "run_id": "46811397522",
     "late": false,
-    "late_seconds": 174,
+    "late_seconds": 557,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -33,12 +33,12 @@
         "incidents": [
           {
             "id": "fm226sc92blq",
-            "title": "Degraded performance on claude.ai and platform.claude.com",
+            "title": "Delays in the arrival of purchased Claude credits",
             "status": "investigating",
             "impact": "minor",
             "url": "https://stspg.io/k6j638b4nthq",
             "started_at": "2026-12-02T03:56:57Z",
-            "updated_at": "2026-12-02T03:56:57Z"
+            "updated_at": "2026-12-02T04:36:34Z"
           }
         ],
         "affected_components": [
@@ -99,23 +99,15 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
-    "previous_checked_at": "2026-12-02T03:39:19Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-02T04:02:54Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "fm226sc92blq",
-            "title": "Degraded performance on claude.ai and platform.claude.com"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "openai": {
