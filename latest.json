@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T21:31:20Z",
-  "scheduled_for": "2026-12-04T21:30:00Z",
+  "checked_at": "2026-12-04T22:01:37Z",
+  "scheduled_for": "2026-12-04T22:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47429399938",
+    "run_id": "47434207605",
     "late": false,
-    "late_seconds": 80,
+    "late_seconds": 97,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -82,17 +82,72 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "major_outage",
+        "summary": "6 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok API: Chat] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/api-chat/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          },
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok API: Chat (Global, api.x.ai)] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/api-global/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          },
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok API: Imagine] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/api-imagine/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          },
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok API: Chat (US, us.api.x.ai)] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/api-us/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          },
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok Bot] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/grok-bot/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          },
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok: grok.com] API model outage",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/grok-com/ps_28040341f6ffcd7c",
+            "started_at": "2026-12-04T21:52:22Z",
+            "updated_at": "2026-12-04T21:52:22Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-04T21:01:40Z",
+    "any": true,
+    "summary": "Grok major outage (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-04T21:31:20Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,8 +166,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "major_outage"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_28040341f6ffcd7c",
+            "title": "[Grok: grok.com] API model outage"
+          }
+        ],
         "incidents_resolved": []
       }
     }
