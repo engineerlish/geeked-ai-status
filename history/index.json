@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-04T22:31:15Z",
-  "snapshots_total": 2381,
+  "updated_at": "2026-12-04T23:01:48Z",
+  "snapshots_total": 2382,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -354,10 +354,10 @@
       "failed": 0
     },
     "2026-12-04": {
-      "snapshots": 45,
+      "snapshots": 46,
       "late": 2,
       "missed": 1,
-      "changed": 5,
+      "changed": 6,
       "failed": 0
     }
   },
@@ -1256,6 +1256,11 @@
       "checked_at": "2026-12-04T22:01:37Z",
       "path": "history/2026/12/04/2201.json",
       "summary": "Grok major outage (was operational); Grok: 1 new incident(s)"
+    },
+    {
+      "checked_at": "2026-12-04T23:01:48Z",
+      "path": "history/2026/12/04/2301.json",
+      "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)"
     }
   ],
   "missed": [
