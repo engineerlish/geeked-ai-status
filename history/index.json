@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-04T00:05:39Z",
-  "snapshots_total": 2337,
+  "updated_at": "2026-12-04T01:16:20Z",
+  "snapshots_total": 2338,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -354,9 +354,9 @@
       "failed": 0
     },
     "2026-12-04": {
-      "snapshots": 1,
-      "late": 0,
-      "missed": 0,
+      "snapshots": 2,
+      "late": 1,
+      "missed": 1,
       "changed": 0,
       "failed": 0
     }
@@ -1338,6 +1338,11 @@
       "slot": "2026-12-03T00:30:00Z",
       "noticed_at": "2026-12-03T01:01:57Z",
       "path": "history/2026/12/03/0101.json"
+    },
+    {
+      "slot": "2026-12-04T00:30:00Z",
+      "noticed_at": "2026-12-04T01:16:20Z",
+      "path": "history/2026/12/04/0116.json"
     }
   ]
 }
