@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T07:31:40Z",
-  "scheduled_for": "2026-12-04T07:30:00Z",
+  "checked_at": "2026-12-04T08:02:00Z",
+  "scheduled_for": "2026-12-04T08:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47289903331",
+    "run_id": "47294017750",
     "late": false,
-    "late_seconds": 100,
+    "late_seconds": 120,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-04T07:01:50Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-04T07:31:40Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,16 +111,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_2e4f00f2688d228a",
-            "title": "[Grok Bot] Google connectors failing in Grok Bot"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
