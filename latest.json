@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T20:01:33Z",
-  "scheduled_for": "2026-12-04T20:00:00Z",
+  "checked_at": "2026-12-04T20:31:37Z",
+  "scheduled_for": "2026-12-04T20:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47414302891",
+    "run_id": "47419452629",
     "late": false,
-    "late_seconds": 93,
+    "late_seconds": 97,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok operational (was unknown)",
-    "previous_checked_at": "2026-12-04T19:31:27Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-04T20:01:33Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,10 +111,7 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "unknown",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
         "incidents_resolved": []
       }
