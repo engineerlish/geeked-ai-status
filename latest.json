@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T19:31:22Z",
-  "scheduled_for": "2026-12-05T19:30:00Z",
+  "checked_at": "2026-12-05T20:01:32Z",
+  "scheduled_for": "2026-12-05T20:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47560063091",
+    "run_id": "47562921469",
     "late": false,
-    "late_seconds": 82,
+    "late_seconds": 92,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT operational (was degraded); ChatGPT: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-05T19:01:40Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-05T19:31:22Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -104,17 +104,9 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "degraded",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-            "title": "Elevated error rates in the Agents API"
-          }
-        ]
+        "incidents_resolved": []
       },
       "xai": {
         "models_added": [],
