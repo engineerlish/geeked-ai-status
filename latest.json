@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-04T23:31:26Z",
-  "scheduled_for": "2026-12-04T23:30:00Z",
+  "checked_at": "2026-12-05T00:03:53Z",
+  "scheduled_for": "2026-12-05T00:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47447403554",
+    "run_id": "47451567273",
     "late": false,
-    "late_seconds": 86,
+    "late_seconds": 233,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -60,7 +60,7 @@
             "impact": "minor",
             "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
             "started_at": "2026-12-04T22:46:18Z",
-            "updated_at": "2026-12-04T23:16:30Z"
+            "updated_at": "2026-12-04T23:47:18Z"
           },
           {
             "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
@@ -104,9 +104,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok operational (was major outage); Grok: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-04T23:01:48Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-04T23:31:26Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -125,17 +125,9 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "major_outage",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "ps_28040341f6ffcd7c",
-            "title": "[Grok: grok.com] API model outage"
-          }
-        ]
+        "incidents_resolved": []
       }
     }
   }
