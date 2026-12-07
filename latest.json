@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T15:01:54Z",
-  "scheduled_for": "2026-12-07T15:00:00Z",
+  "checked_at": "2026-12-07T15:31:22Z",
+  "scheduled_for": "2026-12-07T15:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47848958284",
+    "run_id": "47855064121",
     "late": false,
-    "late_seconds": 114,
+    "late_seconds": 82,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -92,8 +92,17 @@
         "page_url": "https://status.x.ai",
         "error": null,
         "overall": "degraded",
-        "summary": "1 active incident(s)",
+        "summary": "2 active incident(s)",
         "incidents": [
+          {
+            "id": "ps_45bb55f3127cb516",
+            "title": "[Grok Build: Review Agents] Bugbot reviews delayed or not completing",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/review-agents/ps_45bb55f3127cb516",
+            "started_at": "2026-12-07T15:16:05Z",
+            "updated_at": "2026-12-07T15:16:05Z"
+          },
           {
             "id": "ps_af5fc9e39d093d61",
             "title": "[Grok Bot] Gmail connector errors in Grok Bot",
@@ -110,8 +119,8 @@
   },
   "changes": {
     "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-07T14:31:42Z",
+    "summary": "Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-07T15:01:54Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -130,14 +139,11 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
+        "status_changed": null,
         "incidents_started": [
           {
-            "id": "ps_af5fc9e39d093d61",
-            "title": "[Grok Bot] Gmail connector errors in Grok Bot"
+            "id": "ps_45bb55f3127cb516",
+            "title": "[Grok Build: Review Agents] Bugbot reviews delayed or not completing"
           }
         ],
         "incidents_resolved": []
