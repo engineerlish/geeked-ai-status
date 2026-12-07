@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T16:31:37Z",
-  "scheduled_for": "2026-12-07T16:30:00Z",
+  "checked_at": "2026-12-07T17:01:42Z",
+  "scheduled_for": "2026-12-07T17:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47867512591",
+    "run_id": "47873653126",
     "late": false,
-    "late_seconds": 97,
+    "late_seconds": 102,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -92,17 +92,8 @@
         "page_url": "https://status.x.ai",
         "error": null,
         "overall": "degraded",
-        "summary": "2 active incident(s)",
+        "summary": "1 active incident(s)",
         "incidents": [
-          {
-            "id": "ps_45bb55f3127cb516",
-            "title": "[Grok Build: Review Agents] Bugbot reviews delayed or not completing",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/review-agents/ps_45bb55f3127cb516",
-            "started_at": "2026-12-07T15:16:05Z",
-            "updated_at": "2026-12-07T15:16:05Z"
-          },
           {
             "id": "ps_af5fc9e39d093d61",
             "title": "[Grok Bot] Gmail connector errors in Grok Bot",
@@ -118,9 +109,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-07T16:01:53Z",
+    "any": true,
+    "summary": "Grok: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-07T16:31:37Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -141,7 +132,12 @@
         "models_removed": [],
         "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "ps_45bb55f3127cb516",
+            "title": "[Grok Build: Review Agents] Bugbot reviews delayed or not completing"
+          }
+        ]
       }
     }
   }
