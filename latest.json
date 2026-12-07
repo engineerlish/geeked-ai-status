@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T02:33:37Z",
-  "scheduled_for": "2026-12-07T02:30:00Z",
+  "checked_at": "2026-12-07T03:02:04Z",
+  "scheduled_for": "2026-12-07T03:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47736404869",
+    "run_id": "47739543690",
     "late": false,
-    "late_seconds": 217,
+    "late_seconds": 124,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -50,9 +50,18 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
+        "overall": "degraded",
         "summary": "All Systems Operational",
         "incidents": [
+          {
+            "id": "01M9771AXPCZWVY3RR7NRE11N6",
+            "title": "Elevated errors with ChatGPT conversations",
+            "status": "monitoring",
+            "impact": "minor",
+            "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+            "started_at": "2026-12-07T02:58:56Z",
+            "updated_at": "2026-12-07T03:01:35Z"
+          },
           {
             "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
             "title": "Intermittent errors starting and resuming Codex Cloud tasks",
@@ -90,9 +99,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-07T02:02:12Z",
+    "any": true,
+    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-07T02:33:37Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -104,8 +113,16 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "01M9771AXPCZWVY3RR7NRE11N6",
+            "title": "Elevated errors with ChatGPT conversations"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
