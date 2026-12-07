@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T08:34:39Z",
-  "scheduled_for": "2026-12-07T08:30:00Z",
+  "checked_at": "2026-12-07T09:02:11Z",
+  "scheduled_for": "2026-12-07T09:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47781625508",
+    "run_id": "47785909065",
     "late": false,
-    "late_seconds": 279,
+    "late_seconds": 131,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -91,69 +91,24 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "degraded",
-        "summary": "4 active incident(s)",
-        "incidents": [
-          {
-            "id": "ps_b8d31b3ae0d081ee",
-            "title": "[Grok Build: Automations] Degraded performance affecting Grok models",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/automations/ps_b8d31b3ae0d081ee",
-            "started_at": "2026-12-07T08:06:56Z",
-            "updated_at": "2026-12-07T08:06:56Z"
-          },
-          {
-            "id": "ps_b8d31b3ae0d081ee",
-            "title": "[Grok Build: Cloud Agents] Degraded performance affecting Grok models",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/cloud-agents/ps_b8d31b3ae0d081ee",
-            "started_at": "2026-12-07T08:06:56Z",
-            "updated_at": "2026-12-07T08:06:56Z"
-          },
-          {
-            "id": "ps_b8d31b3ae0d081ee",
-            "title": "[Grok Build: Terminal UI] Degraded performance affecting Grok models",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/cursor-cli/ps_b8d31b3ae0d081ee",
-            "started_at": "2026-12-07T08:06:56Z",
-            "updated_at": "2026-12-07T08:06:56Z"
-          },
-          {
-            "id": "ps_b8d31b3ae0d081ee",
-            "title": "[Grok Build: Desktop] Degraded performance affecting Grok models",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/cursor-desktop/ps_b8d31b3ae0d081ee",
-            "started_at": "2026-12-07T08:06:56Z",
-            "updated_at": "2026-12-07T08:06:56Z"
-          }
-        ],
+        "overall": "operational",
+        "summary": "All systems operational",
+        "incidents": [],
         "affected_components": []
       }
     }
   },
   "changes": {
     "any": true,
-    "summary": "Claude operational (was major outage); Claude: 1 incident(s) resolved; Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-07T08:02:13Z",
+    "summary": "Grok operational (was degraded); Grok: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-07T08:34:39Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "major_outage",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "ghh37vs48662",
-            "title": "Elevated errors for multiple models"
-          }
-        ]
+        "incidents_resolved": []
       },
       "openai": {
         "models_added": [],
@@ -166,16 +121,16 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": {
-          "from": "operational",
-          "to": "degraded"
+          "from": "degraded",
+          "to": "operational"
         },
-        "incidents_started": [
+        "incidents_started": [],
+        "incidents_resolved": [
           {
             "id": "ps_b8d31b3ae0d081ee",
             "title": "[Grok Build: Desktop] Degraded performance affecting Grok models"
           }
-        ],
-        "incidents_resolved": []
+        ]
       }
     }
   }
