@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T07:04:00Z",
-  "scheduled_for": "2026-12-07T07:00:00Z",
+  "checked_at": "2026-12-07T07:33:23Z",
+  "scheduled_for": "2026-12-07T07:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47768797039",
+    "run_id": "47772747800",
     "late": false,
-    "late_seconds": 240,
+    "late_seconds": 203,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,10 +28,37 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "major_outage",
+        "summary": "Partial System Outage",
+        "incidents": [
+          {
+            "id": "ghh37vs48662",
+            "title": "Elevated errors for multiple models",
+            "status": "investigating",
+            "impact": "critical",
+            "url": "https://stspg.io/cqvbn61lxbwh",
+            "started_at": "2026-12-07T07:30:15Z",
+            "updated_at": "2026-12-07T07:30:16Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "claude.ai",
+            "status": "major_outage"
+          },
+          {
+            "name": "Claude API (api.anthropic.com)",
+            "status": "major_outage"
+          },
+          {
+            "name": "Claude Code",
+            "status": "major_outage"
+          },
+          {
+            "name": "Claude Cowork",
+            "status": "major_outage"
+          }
+        ]
       }
     },
     "openai": {
@@ -99,15 +126,23 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-07T06:49:22Z",
+    "any": true,
+    "summary": "Claude major outage (was operational); Claude: 1 new incident(s)",
+    "previous_checked_at": "2026-12-07T07:04:00Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "major_outage"
+        },
+        "incidents_started": [
+          {
+            "id": "ghh37vs48662",
+            "title": "Elevated errors for multiple models"
+          }
+        ],
         "incidents_resolved": []
       },
       "openai": {

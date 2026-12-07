@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-07T07:04:00Z",
-  "snapshots_total": 2494,
+  "updated_at": "2026-12-07T07:33:23Z",
+  "snapshots_total": 2495,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -375,10 +375,10 @@
       "failed": 0
     },
     "2026-12-07": {
-      "snapshots": 15,
+      "snapshots": 16,
       "late": 2,
       "missed": 0,
-      "changed": 1,
+      "changed": 2,
       "failed": 0
     }
   },
@@ -1317,6 +1317,11 @@
       "checked_at": "2026-12-07T03:02:04Z",
       "path": "history/2026/12/07/0302.json",
       "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)"
+    },
+    {
+      "checked_at": "2026-12-07T07:33:23Z",
+      "path": "history/2026/12/07/0733.json",
+      "summary": "Claude major outage (was operational); Claude: 1 new incident(s)"
     }
   ],
   "missed": [
