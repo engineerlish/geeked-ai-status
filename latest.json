@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T14:31:42Z",
-  "scheduled_for": "2026-12-07T14:30:00Z",
+  "checked_at": "2026-12-07T15:01:54Z",
+  "scheduled_for": "2026-12-07T15:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47842936241",
+    "run_id": "47848958284",
     "late": false,
-    "late_seconds": 102,
+    "late_seconds": 114,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -91,17 +91,27 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "degraded",
+        "summary": "1 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_af5fc9e39d093d61",
+            "title": "[Grok Bot] Gmail connector errors in Grok Bot",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/grok-bot/ps_af5fc9e39d093d61",
+            "started_at": "2026-12-07T14:47:43Z",
+            "updated_at": "2026-12-07T14:47:43Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-07T14:01:47Z",
+    "any": true,
+    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-07T14:31:42Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -120,8 +130,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_af5fc9e39d093d61",
+            "title": "[Grok Bot] Gmail connector errors in Grok Bot"
+          }
+        ],
         "incidents_resolved": []
       }
     }
