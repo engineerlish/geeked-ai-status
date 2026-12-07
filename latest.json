@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T08:02:13Z",
-  "scheduled_for": "2026-12-07T08:00:00Z",
+  "checked_at": "2026-12-07T08:34:39Z",
+  "scheduled_for": "2026-12-07T08:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "47776723882",
+    "run_id": "47781625508",
     "late": false,
-    "late_seconds": 133,
+    "late_seconds": 279,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,37 +28,10 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "major_outage",
-        "summary": "Partial System Outage",
-        "incidents": [
-          {
-            "id": "ghh37vs48662",
-            "title": "Elevated errors for multiple models",
-            "status": "investigating",
-            "impact": "critical",
-            "url": "https://stspg.io/cqvbn61lxbwh",
-            "started_at": "2026-12-07T07:30:15Z",
-            "updated_at": "2026-12-07T07:30:16Z"
-          }
-        ],
-        "affected_components": [
-          {
-            "name": "claude.ai",
-            "status": "major_outage"
-          },
-          {
-            "name": "Claude API (api.anthropic.com)",
-            "status": "major_outage"
-          },
-          {
-            "name": "Claude Code",
-            "status": "major_outage"
-          },
-          {
-            "name": "Claude Cowork",
-            "status": "major_outage"
-          }
-        ]
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
       }
     },
     "openai": {
@@ -118,24 +91,69 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "degraded",
+        "summary": "4 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_b8d31b3ae0d081ee",
+            "title": "[Grok Build: Automations] Degraded performance affecting Grok models",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/automations/ps_b8d31b3ae0d081ee",
+            "started_at": "2026-12-07T08:06:56Z",
+            "updated_at": "2026-12-07T08:06:56Z"
+          },
+          {
+            "id": "ps_b8d31b3ae0d081ee",
+            "title": "[Grok Build: Cloud Agents] Degraded performance affecting Grok models",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cloud-agents/ps_b8d31b3ae0d081ee",
+            "started_at": "2026-12-07T08:06:56Z",
+            "updated_at": "2026-12-07T08:06:56Z"
+          },
+          {
+            "id": "ps_b8d31b3ae0d081ee",
+            "title": "[Grok Build: Terminal UI] Degraded performance affecting Grok models",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cursor-cli/ps_b8d31b3ae0d081ee",
+            "started_at": "2026-12-07T08:06:56Z",
+            "updated_at": "2026-12-07T08:06:56Z"
+          },
+          {
+            "id": "ps_b8d31b3ae0d081ee",
+            "title": "[Grok Build: Desktop] Degraded performance affecting Grok models",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cursor-desktop/ps_b8d31b3ae0d081ee",
+            "started_at": "2026-12-07T08:06:56Z",
+            "updated_at": "2026-12-07T08:06:56Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-07T07:33:23Z",
+    "any": true,
+    "summary": "Claude operational (was major outage); Claude: 1 incident(s) resolved; Grok degraded (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-07T08:02:13Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "major_outage",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "ghh37vs48662",
+            "title": "Elevated errors for multiple models"
+          }
+        ]
       },
       "openai": {
         "models_added": [],
@@ -147,8 +165,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_b8d31b3ae0d081ee",
+            "title": "[Grok Build: Desktop] Degraded performance affecting Grok models"
+          }
+        ],
         "incidents_resolved": []
       }
     }
