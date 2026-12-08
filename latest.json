@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T06:38:38Z",
-  "scheduled_for": "2026-12-08T06:30:00Z",
+  "checked_at": "2026-12-08T07:01:37Z",
+  "scheduled_for": "2026-12-08T07:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48003896878",
+    "run_id": "48007072304",
     "late": false,
-    "late_seconds": 518,
+    "late_seconds": 97,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -50,10 +50,65 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "degraded",
+        "summary": "Partial System Degradation",
+        "incidents": [
+          {
+            "id": "01M9A77Y1ESXC8R0B0SV7Q3M8F",
+            "title": "Elevated errors with ChatGPT conversations",
+            "status": "identified",
+            "impact": "minor",
+            "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+            "started_at": "2026-12-08T07:00:16Z",
+            "updated_at": "2026-12-08T07:00:16Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Conversations",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Login",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "ChatGPT Work",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Codex in ChatGPT Desktop",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Compliance API",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Search",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "File uploads",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Voice mode",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "GPTs",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Image Generation",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Deep Research",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "xai": {
@@ -80,9 +135,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-08T06:03:13Z",
+    "any": true,
+    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-08T06:38:38Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -94,8 +149,16 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "01M9A77Y1ESXC8R0B0SV7Q3M8F",
+            "title": "Elevated errors with ChatGPT conversations"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
