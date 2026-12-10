@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T10:02:19Z",
-  "scheduled_for": "2026-12-10T10:00:00Z",
+  "checked_at": "2026-12-10T10:34:07Z",
+  "scheduled_for": "2026-12-10T10:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48520761498",
+    "run_id": "48526327818",
     "late": false,
-    "late_seconds": 139,
+    "late_seconds": 247,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -55,12 +55,12 @@
         "incidents": [
           {
             "id": "01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
-            "title": "Elevated errors across ChatGPT web",
-            "status": "investigating",
+            "title": "Elevated errors with ChatGPT web and Codex Web",
+            "status": "monitoring",
             "impact": "minor",
             "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
             "started_at": "2026-12-10T09:32:04Z",
-            "updated_at": "2026-12-10T10:00:52Z"
+            "updated_at": "2026-12-10T10:33:27Z"
           }
         ],
         "affected_components": [
@@ -70,6 +70,10 @@
           },
           {
             "name": "ChatGPT Work",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "GPTs",
             "status": "degraded_performance"
           }
         ]
@@ -101,7 +105,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-10T09:36:04Z",
+    "previous_checked_at": "2026-12-10T10:02:19Z",
     "providers": {
       "anthropic": {
         "models_added": [],
