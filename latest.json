@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T13:02:13Z",
-  "scheduled_for": "2026-12-10T13:00:00Z",
+  "checked_at": "2026-12-10T13:34:18Z",
+  "scheduled_for": "2026-12-10T13:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48551838388",
+    "run_id": "48557735443",
     "late": false,
-    "late_seconds": 133,
+    "late_seconds": 258,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-10T12:41:08Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-10T13:02:13Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,16 +111,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_ff669d22e205588a",
-            "title": "[Grok Bot] Elevated error rates affecting Grok Bot"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
