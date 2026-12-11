@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T13:02:13Z",
-  "scheduled_for": "2026-12-11T13:00:00Z",
+  "checked_at": "2026-12-11T13:34:25Z",
+  "scheduled_for": "2026-12-11T13:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48788004336",
+    "run_id": "48793333066",
     "late": false,
-    "late_seconds": 133,
+    "late_seconds": 265,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -80,9 +80,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT operational (was degraded); ChatGPT: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-11T12:39:56Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-11T13:02:13Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -94,17 +94,9 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "degraded",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
-            "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work"
-          }
-        ]
+        "incidents_resolved": []
       },
       "xai": {
         "models_added": [],
