@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T04:02:26Z",
-  "scheduled_for": "2026-12-11T04:00:00Z",
+  "checked_at": "2026-12-11T04:36:26Z",
+  "scheduled_for": "2026-12-11T04:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48710231979",
+    "run_id": "48714487612",
     "late": false,
-    "late_seconds": 146,
+    "late_seconds": 386,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -52,7 +52,17 @@
         "error": null,
         "overall": "operational",
         "summary": "All Systems Operational",
-        "incidents": [],
+        "incidents": [
+          {
+            "id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+            "title": "Elevated errors with Codex and ChatGPT conversations",
+            "status": "investigating",
+            "impact": "none",
+            "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
+            "started_at": "2026-12-11T04:31:26Z",
+            "updated_at": "2026-12-11T04:31:26Z"
+          }
+        ],
         "affected_components": []
       }
     },
@@ -80,9 +90,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-11T03:38:01Z",
+    "any": true,
+    "summary": "ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-11T04:02:26Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -95,7 +105,12 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": null,
-        "incidents_started": [],
+        "incidents_started": [
+          {
+            "id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+            "title": "Elevated errors with Codex and ChatGPT conversations"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
