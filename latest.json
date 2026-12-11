@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T00:52:55Z",
-  "scheduled_for": "2026-12-11T00:30:00Z",
+  "checked_at": "2026-12-11T01:07:33Z",
+  "scheduled_for": "2026-12-11T01:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48685430378",
-    "late": true,
-    "late_seconds": 1375,
+    "run_id": "48687521639",
+    "late": false,
+    "late_seconds": 453,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -34,11 +34,11 @@
           {
             "id": "ny2cxjf1b0hr",
             "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
-            "status": "investigating",
+            "status": "monitoring",
             "impact": "major",
             "url": "https://stspg.io/pdz23zjf7lbg",
             "started_at": "2026-12-11T00:49:32Z",
-            "updated_at": "2026-12-11T00:49:32Z"
+            "updated_at": "2026-12-11T00:52:35Z"
           }
         ],
         "affected_components": [
@@ -107,23 +107,15 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Claude partial outage (was operational); Claude: 1 new incident(s)",
-    "previous_checked_at": "2026-12-11T00:04:40Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-11T00:52:55Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "partial_outage"
-        },
-        "incidents_started": [
-          {
-            "id": "ny2cxjf1b0hr",
-            "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "openai": {
