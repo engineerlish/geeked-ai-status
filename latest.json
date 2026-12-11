@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T16:35:19Z",
-  "scheduled_for": "2026-12-11T16:30:00Z",
+  "checked_at": "2026-12-11T17:02:18Z",
+  "scheduled_for": "2026-12-11T17:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48826616573",
+    "run_id": "48831696769",
     "late": false,
-    "late_seconds": 319,
+    "late_seconds": 138,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-11T16:02:21Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-11T16:35:19Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,16 +111,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_3e32036412245933",
-            "title": "[Grok Bot: Bot computer] Grok Bot computer tool errors and delays"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
