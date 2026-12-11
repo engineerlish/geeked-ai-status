@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T05:02:29Z",
-  "scheduled_for": "2026-12-11T05:00:00Z",
+  "checked_at": "2026-12-11T05:35:10Z",
+  "scheduled_for": "2026-12-11T05:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "48717665733",
+    "run_id": "48721761712",
     "late": false,
-    "late_seconds": 149,
+    "late_seconds": 310,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -60,7 +60,7 @@
             "impact": "none",
             "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
             "started_at": "2026-12-11T04:31:26Z",
-            "updated_at": "2026-12-11T04:59:58Z"
+            "updated_at": "2026-12-11T05:34:52Z"
           }
         ],
         "affected_components": []
@@ -92,7 +92,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-11T04:36:26Z",
+    "previous_checked_at": "2026-12-11T05:02:29Z",
     "providers": {
       "anthropic": {
         "models_added": [],
