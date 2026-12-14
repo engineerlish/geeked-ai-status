@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14T14:02:08Z",
-  "scheduled_for": "2026-12-14T14:00:00Z",
+  "checked_at": "2026-12-14T14:36:12Z",
+  "scheduled_for": "2026-12-14T14:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "49303829402",
+    "run_id": "49310868866",
     "late": false,
-    "late_seconds": 128,
+    "late_seconds": 372,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -60,10 +60,66 @@
             "impact": "minor",
             "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
             "started_at": "2026-12-13T21:43:07Z",
-            "updated_at": "2026-12-13T21:56:13Z"
+            "updated_at": "2026-12-14T14:31:39Z"
           }
         ],
         "affected_components": [
+          {
+            "name": "Chat Completions",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Responses",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Agents",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Decisions",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Fine-tuning",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Embeddings",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Images",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Batch",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Audio",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Moderations",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Realtime",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Files",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Login",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Live",
+            "status": "degraded_performance"
+          },
           {
             "name": "ChatGPT Work",
             "status": "degraded_performance"
@@ -97,7 +153,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-14T13:35:23Z",
+    "previous_checked_at": "2026-12-14T14:02:08Z",
     "providers": {
       "anthropic": {
         "models_added": [],
