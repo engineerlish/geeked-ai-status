@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T14:01:47Z",
-  "scheduled_for": "2026-12-15T14:00:00Z",
+  "checked_at": "2026-12-15T14:34:39Z",
+  "scheduled_for": "2026-12-15T14:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "49557720998",
+    "run_id": "49564551887",
     "late": false,
-    "late_seconds": 107,
+    "late_seconds": 279,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -99,9 +99,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-15T13:33:49Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-15T14:01:47Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -115,12 +115,7 @@
         "models_removed": [],
         "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "01M9WHGEF3X6GW7EP189WBZ7A3",
-            "title": "Elevated errors with Responses API background mode"
-          }
-        ]
+        "incidents_resolved": []
       },
       "xai": {
         "models_added": [],
