@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T20:02:19Z",
-  "scheduled_for": "2026-12-15T20:00:00Z",
+  "checked_at": "2026-12-15T20:33:51Z",
+  "scheduled_for": "2026-12-15T20:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "49634511191",
+    "run_id": "49640924039",
     "late": false,
-    "late_seconds": 139,
+    "late_seconds": 231,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -54,6 +54,15 @@
         "summary": "Partial System Degradation",
         "incidents": [
           {
+            "id": "01M9XP3AVEKE64AMNNWTR9T4TC",
+            "title": "Some private plugin skills may not load in ChatGPT",
+            "status": "identified",
+            "impact": "minor",
+            "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+            "started_at": "2026-12-15T20:25:28Z",
+            "updated_at": "2026-12-15T20:25:28Z"
+          },
+          {
             "id": "01M9VE1PE09RNXST33PT0ZTXPT",
             "title": "Delays opening and sharing files in ChatGPT",
             "status": "monitoring",
@@ -99,9 +108,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-15T19:31:35Z",
+    "any": true,
+    "summary": "ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-15T20:02:19Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -114,7 +123,12 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": null,
-        "incidents_started": [],
+        "incidents_started": [
+          {
+            "id": "01M9XP3AVEKE64AMNNWTR9T4TC",
+            "title": "Some private plugin skills may not load in ChatGPT"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
