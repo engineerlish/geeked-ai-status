@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T02:02:28Z",
-  "scheduled_for": "2026-12-15T02:00:00Z",
+  "checked_at": "2026-12-15T02:37:44Z",
+  "scheduled_for": "2026-12-15T02:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "49443345780",
+    "run_id": "49448312038",
     "late": false,
-    "late_seconds": 148,
+    "late_seconds": 464,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -99,9 +99,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-15T01:34:25Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-15T02:02:28Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -115,12 +115,7 @@
         "models_removed": [],
         "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "01M9VJT5YX934SDTK57YZT3N62",
-            "title": "Elevated error rates across ChatGPT, Codex"
-          }
-        ]
+        "incidents_resolved": []
       },
       "xai": {
         "models_added": [],
