@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T00:52:36Z",
-  "scheduled_for": "2026-12-15T00:30:00Z",
+  "checked_at": "2026-12-15T01:06:38Z",
+  "scheduled_for": "2026-12-15T01:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "49433107898",
-    "late": true,
-    "late_seconds": 1356,
+    "run_id": "49435270339",
+    "late": false,
+    "late_seconds": 398,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -56,11 +56,11 @@
           {
             "id": "01M9VJT5YX934SDTK57YZT3N62",
             "title": "Elevated error rates across ChatGPT, Codex",
-            "status": "identified",
+            "status": "monitoring",
             "impact": "minor",
             "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62",
             "started_at": "2026-12-15T00:49:33Z",
-            "updated_at": "2026-12-15T00:50:03Z"
+            "updated_at": "2026-12-15T00:57:43Z"
           },
           {
             "id": "01M9VE1PE09RNXST33PT0ZTXPT",
@@ -140,9 +140,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT: 1 new incident(s)",
-    "previous_checked_at": "2026-12-15T00:04:38Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-15T00:52:36Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -155,12 +155,7 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": null,
-        "incidents_started": [
-          {
-            "id": "01M9VJT5YX934SDTK57YZT3N62",
-            "title": "Elevated error rates across ChatGPT, Codex"
-          }
-        ],
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "xai": {
