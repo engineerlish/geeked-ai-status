@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-16T05:31:37Z",
-  "snapshots_total": 2922,
+  "updated_at": "2026-12-16T06:02:42Z",
+  "snapshots_total": 2923,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -438,10 +438,10 @@
       "failed": 0
     },
     "2026-12-16": {
-      "snapshots": 12,
+      "snapshots": 13,
       "late": 1,
       "missed": 0,
-      "changed": 0,
+      "changed": 1,
       "failed": 0
     }
   },
@@ -1555,6 +1555,11 @@
       "checked_at": "2026-12-15T20:33:51Z",
       "path": "history/2026/12/15/2033.json",
       "summary": "ChatGPT: 1 new incident(s)"
+    },
+    {
+      "checked_at": "2026-12-16T06:02:42Z",
+      "path": "history/2026/12/16/0602.json",
+      "summary": "ChatGPT: 1 incident(s) resolved"
     }
   ],
   "missed": [
