@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T17:31:33Z",
-  "scheduled_for": "2026-12-17T17:30:00Z",
+  "checked_at": "2026-12-17T18:01:49Z",
+  "scheduled_for": "2026-12-17T18:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50114700136",
+    "run_id": "50120875869",
     "late": false,
-    "late_seconds": 93,
+    "late_seconds": 109,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -95,9 +95,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "ChatGPT degraded (was operational); ChatGPT: 1 new incident(s)",
-    "previous_checked_at": "2026-12-17T17:01:43Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-17T17:31:33Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -109,16 +109,8 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "01MA2FKGW2GF5JCKBP5WPB5PNC",
-            "title": "Elevated errors with ChatGPT conversations"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "xai": {
