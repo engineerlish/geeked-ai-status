@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T23:31:44Z",
-  "scheduled_for": "2026-12-17T23:30:00Z",
+  "checked_at": "2026-12-18T00:03:49Z",
+  "scheduled_for": "2026-12-18T00:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50183782404",
+    "run_id": "50188815276",
     "late": false,
-    "late_seconds": 104,
+    "late_seconds": 229,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -52,7 +52,17 @@
         "error": null,
         "overall": "operational",
         "summary": "All Systems Operational",
-        "incidents": [],
+        "incidents": [
+          {
+            "id": "01MA37A2APHTRAC9CNQQN6MNJP",
+            "title": "Issue creating new support requests",
+            "status": "investigating",
+            "impact": "none",
+            "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+            "started_at": "2026-12-18T00:02:26Z",
+            "updated_at": "2026-12-18T00:02:26Z"
+          }
+        ],
         "affected_components": []
       }
     },
@@ -80,9 +90,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-17T23:01:30Z",
+    "any": true,
+    "summary": "ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-17T23:31:44Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -95,7 +105,12 @@
         "models_added": [],
         "models_removed": [],
         "status_changed": null,
-        "incidents_started": [],
+        "incidents_started": [
+          {
+            "id": "01MA37A2APHTRAC9CNQQN6MNJP",
+            "title": "Issue creating new support requests"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
