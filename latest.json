@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T18:01:40Z",
-  "scheduled_for": "2026-12-18T18:00:00Z",
+  "checked_at": "2026-12-18T18:31:35Z",
+  "scheduled_for": "2026-12-18T18:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50355809489",
+    "run_id": "50361348907",
     "late": false,
-    "late_seconds": 100,
+    "late_seconds": 95,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -50,25 +50,10 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "degraded",
-        "summary": "Partial System Degradation",
-        "incidents": [
-          {
-            "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
-            "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
-            "status": "investigating",
-            "impact": "minor",
-            "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
-            "started_at": "2026-12-18T16:21:52Z",
-            "updated_at": "2026-12-18T16:21:52Z"
-          }
-        ],
-        "affected_components": [
-          {
-            "name": "Conversations",
-            "status": "degraded_performance"
-          }
-        ]
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
       }
     },
     "xai": {
@@ -95,9 +80,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-18T17:31:25Z",
+    "any": true,
+    "summary": "ChatGPT operational (was degraded); ChatGPT: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-18T18:01:40Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -109,9 +94,17 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "degraded",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "01MA4ZBEKATQ731FN6HPE08YQ9",
+            "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)"
+          }
+        ]
       },
       "xai": {
         "models_added": [],
