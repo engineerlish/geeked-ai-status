@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T01:01:34Z",
-  "scheduled_for": "2026-12-18T01:00:00Z",
+  "checked_at": "2026-12-18T01:30:52Z",
+  "scheduled_for": "2026-12-18T01:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50197527110",
+    "run_id": "50201729776",
     "late": false,
-    "late_seconds": 94,
+    "late_seconds": 52,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -56,11 +56,11 @@
           {
             "id": "01MA37A2APHTRAC9CNQQN6MNJP",
             "title": "Issue creating new support requests",
-            "status": "identified",
+            "status": "monitoring",
             "impact": "none",
             "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
             "started_at": "2026-12-18T00:02:26Z",
-            "updated_at": "2026-12-18T00:31:50Z"
+            "updated_at": "2026-12-18T01:12:11Z"
           }
         ],
         "affected_components": []
@@ -92,7 +92,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-18T00:41:44Z",
+    "previous_checked_at": "2026-12-18T01:01:34Z",
     "providers": {
       "anthropic": {
         "models_added": [],
