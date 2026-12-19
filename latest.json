@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T18:01:57Z",
-  "scheduled_for": "2026-12-19T18:00:00Z",
+  "checked_at": "2026-12-19T18:31:15Z",
+  "scheduled_for": "2026-12-19T18:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50520817420",
+    "run_id": "50523973910",
     "late": false,
-    "late_seconds": 117,
+    "late_seconds": 75,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -95,23 +95,15 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
-    "previous_checked_at": "2026-12-19T17:31:20Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-19T18:01:57Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "km1ylh66ddcx",
-            "title": "Some users unable to sign in with Apple on the Claude iOS app"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "openai": {
