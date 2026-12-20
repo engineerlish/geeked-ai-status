@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T01:01:36Z",
-  "scheduled_for": "2026-12-20T01:00:00Z",
+  "checked_at": "2026-12-20T01:31:32Z",
+  "scheduled_for": "2026-12-20T01:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50562542063",
+    "run_id": "50565332689",
     "late": false,
-    "late_seconds": 96,
+    "late_seconds": 92,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -65,10 +65,37 @@
         "source": "https://status.openai.com/api/v2/summary.json",
         "page_url": "https://status.openai.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "partial_outage",
+        "summary": "Partial System Outage",
+        "incidents": [
+          {
+            "id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+            "title": "Elevated errors and latency across several APIs",
+            "status": "monitoring",
+            "impact": "major",
+            "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+            "started_at": "2026-12-20T01:03:17Z",
+            "updated_at": "2026-12-20T01:18:34Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Chat Completions",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Moderations",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Realtime",
+            "status": "partial_outage"
+          },
+          {
+            "name": "Live",
+            "status": "partial_outage"
+          }
+        ]
       }
     },
     "xai": {
@@ -95,9 +122,9 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-20T00:41:43Z",
+    "any": true,
+    "summary": "ChatGPT partial outage (was operational); ChatGPT: 1 new incident(s)",
+    "previous_checked_at": "2026-12-20T01:01:36Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -109,8 +136,16 @@
       "openai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "partial_outage"
+        },
+        "incidents_started": [
+          {
+            "id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+            "title": "Elevated errors and latency across several APIs"
+          }
+        ],
         "incidents_resolved": []
       },
       "xai": {
