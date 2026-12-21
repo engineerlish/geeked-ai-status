@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:03:26Z",
-  "scheduled_for": "2026-12-21T06:00:00Z",
+  "checked_at": "2026-12-21T06:44:48Z",
+  "scheduled_for": "2026-12-21T06:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50739844633",
-    "late": false,
-    "late_seconds": 206,
+    "run_id": "50745378239",
+    "late": true,
+    "late_seconds": 888,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -87,17 +87,54 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "degraded",
+        "summary": "4 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_50d85c976539a3d4",
+            "title": "[Grok API: Chat] Degraded performance on Grok 4.7 Coding",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/api-chat/ps_50d85c976539a3d4",
+            "started_at": "2026-12-21T06:42:03Z",
+            "updated_at": "2026-12-21T06:42:03Z"
+          },
+          {
+            "id": "ps_50d85c976539a3d4",
+            "title": "[Grok Build: Cloud Agents] Degraded performance on Grok 4.7 Coding",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cloud-agents/ps_50d85c976539a3d4",
+            "started_at": "2026-12-21T06:42:03Z",
+            "updated_at": "2026-12-21T06:42:03Z"
+          },
+          {
+            "id": "ps_50d85c976539a3d4",
+            "title": "[Grok Build: Desktop] Degraded performance on Grok 4.7 Coding",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cursor-desktop/ps_50d85c976539a3d4",
+            "started_at": "2026-12-21T06:42:03Z",
+            "updated_at": "2026-12-21T06:42:03Z"
+          },
+          {
+            "id": "ps_50d85c976539a3d4",
+            "title": "[Grok Build: iOS] Degraded performance on Grok 4.7 Coding",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cursor-ios/ps_50d85c976539a3d4",
+            "started_at": "2026-12-21T06:42:03Z",
+            "updated_at": "2026-12-21T06:42:03Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-21T05:31:36Z",
+    "any": true,
+    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-21T06:03:26Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -116,8 +153,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_50d85c976539a3d4",
+            "title": "[Grok Build: iOS] Degraded performance on Grok 4.7 Coding"
+          }
+        ],
         "incidents_resolved": []
       }
     }
