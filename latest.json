@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T06:44:48Z",
-  "scheduled_for": "2026-12-21T06:30:00Z",
+  "checked_at": "2026-12-21T07:02:00Z",
+  "scheduled_for": "2026-12-21T07:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50745378239",
-    "late": true,
-    "late_seconds": 888,
+    "run_id": "50747697686",
+    "late": false,
+    "late_seconds": 120,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -132,9 +132,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-21T06:03:26Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-21T06:44:48Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -153,16 +153,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_50d85c976539a3d4",
-            "title": "[Grok Build: iOS] Degraded performance on Grok 4.7 Coding"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
