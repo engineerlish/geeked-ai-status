@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21T16:01:30Z",
-  "scheduled_for": "2026-12-21T16:00:00Z",
+  "checked_at": "2026-12-21T16:31:22Z",
+  "scheduled_for": "2026-12-21T16:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "50840811394",
+    "run_id": "50846850649",
     "late": false,
-    "late_seconds": 90,
+    "late_seconds": 82,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -29,24 +29,19 @@
         "page_url": "https://status.claude.com",
         "error": null,
         "overall": "degraded",
-        "summary": "Partially Degraded Service",
+        "summary": "All Systems Operational",
         "incidents": [
           {
             "id": "km1ylh66ddcx",
             "title": "Some users unable to sign in with Apple on the Claude iOS app",
-            "status": "investigating",
+            "status": "monitoring",
             "impact": "minor",
             "url": "https://stspg.io/l42xrw8rf59h",
             "started_at": "2026-12-19T17:55:43Z",
-            "updated_at": "2026-12-20T04:11:30Z"
+            "updated_at": "2026-12-21T16:26:19Z"
           }
         ],
-        "affected_components": [
-          {
-            "name": "claude.ai",
-            "status": "degraded_performance"
-          }
-        ]
+        "affected_components": []
       }
     },
     "openai": {
@@ -97,7 +92,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-21T15:31:14Z",
+    "previous_checked_at": "2026-12-21T16:01:30Z",
     "providers": {
       "anthropic": {
         "models_added": [],
