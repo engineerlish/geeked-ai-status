@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-26T01:31:32Z",
-  "scheduled_for": "2026-12-26T01:30:00Z",
+  "checked_at": "2026-12-26T02:01:49Z",
+  "scheduled_for": "2026-12-26T02:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "51877896409",
+    "run_id": "51881122390",
     "late": false,
-    "late_seconds": 92,
+    "late_seconds": 109,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -72,54 +72,17 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "degraded",
-        "summary": "4 active incident(s)",
-        "incidents": [
-          {
-            "id": "ps_36d163df156ff8f1",
-            "title": "[Grok: Android] Issues with images and files in Grok and Imagine",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/android-app/ps_36d163df156ff8f1",
-            "started_at": "2026-12-25T23:24:04Z",
-            "updated_at": "2026-12-25T23:24:04Z"
-          },
-          {
-            "id": "ps_36d163df156ff8f1",
-            "title": "[Grok: grok.com] Issues with images and files in Grok and Imagine",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/grok-com/ps_36d163df156ff8f1",
-            "started_at": "2026-12-25T23:24:04Z",
-            "updated_at": "2026-12-25T23:24:04Z"
-          },
-          {
-            "id": "ps_36d163df156ff8f1",
-            "title": "[Grok: Imagine] Issues with images and files in Grok and Imagine",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/imagine/ps_36d163df156ff8f1",
-            "started_at": "2026-12-25T23:24:04Z",
-            "updated_at": "2026-12-25T23:24:04Z"
-          },
-          {
-            "id": "ps_36d163df156ff8f1",
-            "title": "[Grok: iOS] Issues with images and files in Grok and Imagine",
-            "status": "active",
-            "impact": "minor",
-            "url": "https://status.x.ai/ios-app/ps_36d163df156ff8f1",
-            "started_at": "2026-12-25T23:24:04Z",
-            "updated_at": "2026-12-25T23:24:04Z"
-          }
-        ],
+        "overall": "operational",
+        "summary": "All systems operational",
+        "incidents": [],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-26T01:01:37Z",
+    "any": true,
+    "summary": "Grok operational (was degraded); Grok: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-26T01:31:32Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -138,9 +101,17 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "degraded",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "ps_36d163df156ff8f1",
+            "title": "[Grok: iOS] Issues with images and files in Grok and Imagine"
+          }
+        ]
       }
     }
   }
