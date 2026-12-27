@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T11:30:57Z",
-  "scheduled_for": "2026-12-27T11:30:00Z",
+  "checked_at": "2026-12-27T12:01:43Z",
+  "scheduled_for": "2026-12-27T12:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52101954099",
+    "run_id": "52105407595",
     "late": false,
-    "late_seconds": 57,
+    "late_seconds": 103,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -34,11 +34,11 @@
           {
             "id": "vvbkfxvwkx5m",
             "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
-            "status": "investigating",
+            "status": "monitoring",
             "impact": "minor",
             "url": "https://stspg.io/228ghwd6fym2",
             "started_at": "2026-12-27T11:21:30Z",
-            "updated_at": "2026-12-27T11:21:30Z"
+            "updated_at": "2026-12-27T11:37:41Z"
           }
         ],
         "affected_components": [
@@ -99,23 +99,15 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
-    "previous_checked_at": "2026-12-27T11:01:39Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-27T11:30:57Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "vvbkfxvwkx5m",
-            "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "openai": {
