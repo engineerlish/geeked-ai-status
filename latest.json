@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T11:01:39Z",
-  "scheduled_for": "2026-12-27T11:00:00Z",
+  "checked_at": "2026-12-27T11:30:57Z",
+  "scheduled_for": "2026-12-27T11:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52098627439",
+    "run_id": "52101954099",
     "late": false,
-    "late_seconds": 99,
+    "late_seconds": 57,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -28,10 +28,29 @@
         "source": "https://status.claude.com/api/v2/summary.json",
         "page_url": "https://status.claude.com",
         "error": null,
-        "overall": "operational",
-        "summary": "All Systems Operational",
-        "incidents": [],
-        "affected_components": []
+        "overall": "degraded",
+        "summary": "Partially Degraded Service",
+        "incidents": [
+          {
+            "id": "vvbkfxvwkx5m",
+            "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+            "status": "investigating",
+            "impact": "minor",
+            "url": "https://stspg.io/228ghwd6fym2",
+            "started_at": "2026-12-27T11:21:30Z",
+            "updated_at": "2026-12-27T11:21:30Z"
+          }
+        ],
+        "affected_components": [
+          {
+            "name": "Claude Code",
+            "status": "degraded_performance"
+          },
+          {
+            "name": "Claude Cowork",
+            "status": "degraded_performance"
+          }
+        ]
       }
     },
     "openai": {
@@ -80,15 +99,23 @@
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-27T10:31:06Z",
+    "any": true,
+    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
+    "previous_checked_at": "2026-12-27T11:01:39Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "vvbkfxvwkx5m",
+            "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive"
+          }
+        ],
         "incidents_resolved": []
       },
       "openai": {
