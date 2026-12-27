@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T12:33:03Z",
-  "scheduled_for": "2026-12-27T12:30:00Z",
+  "checked_at": "2026-12-27T13:01:21Z",
+  "scheduled_for": "2026-12-27T13:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52109082452",
+    "run_id": "52112362495",
     "late": false,
-    "late_seconds": 183,
+    "late_seconds": 81,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -38,7 +38,7 @@
             "impact": "minor",
             "url": "https://stspg.io/228ghwd6fym2",
             "started_at": "2026-12-27T11:21:30Z",
-            "updated_at": "2026-12-27T12:13:28Z"
+            "updated_at": "2026-12-27T12:46:19Z"
           }
         ],
         "affected_components": [
@@ -101,7 +101,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-27T12:01:43Z",
+    "previous_checked_at": "2026-12-27T12:33:03Z",
     "providers": {
       "anthropic": {
         "models_added": [],
