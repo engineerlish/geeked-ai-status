@@ -1,7 +1,7 @@
 {
   "index_version": 1,
-  "updated_at": "2026-12-28T13:31:17Z",
-  "snapshots_total": 3514,
+  "updated_at": "2026-12-28T14:01:54Z",
+  "snapshots_total": 3515,
   "days": {
     "2026-10-15": {
       "snapshots": 5,
@@ -522,10 +522,10 @@
       "failed": 0
     },
     "2026-12-28": {
-      "snapshots": 28,
+      "snapshots": 29,
       "late": 2,
       "missed": 0,
-      "changed": 0,
+      "changed": 1,
       "failed": 0
     }
   },
@@ -1774,6 +1774,11 @@
       "checked_at": "2026-12-27T13:31:15Z",
       "path": "history/2026/12/27/1331.json",
       "summary": "Claude operational (was degraded); Claude: 1 incident(s) resolved"
+    },
+    {
+      "checked_at": "2026-12-28T14:01:54Z",
+      "path": "history/2026/12/28/1401.json",
+      "summary": "Grok degraded (was operational); Grok: 1 new incident(s)"
     }
   ],
   "missed": [
