@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T19:01:15Z",
-  "scheduled_for": "2026-12-28T19:00:00Z",
+  "checked_at": "2026-12-28T19:31:22Z",
+  "scheduled_for": "2026-12-28T19:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52363963525",
+    "run_id": "52369246606",
     "late": false,
-    "late_seconds": 75,
+    "late_seconds": 82,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -72,72 +72,17 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "major_outage",
-        "summary": "6 active incident(s)",
-        "incidents": [
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Build: Automations] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/automations/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          },
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Build: Cloud Agents] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/cloud-agents/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          },
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Build: Terminal UI] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/cursor-cli/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          },
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Build: cursor.com] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/cursor-com/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          },
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Build: Desktop] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/cursor-desktop/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          },
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Bot] Degraded agent performance requests on Default and Grok models",
-            "status": "active",
-            "impact": "critical",
-            "url": "https://status.x.ai/grok-bot/ps_c494e673ba959963",
-            "started_at": "2026-12-28T13:53:01Z",
-            "updated_at": "2026-12-28T13:53:01Z"
-          }
-        ],
+        "overall": "operational",
+        "summary": "All systems operational",
+        "incidents": [],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-28T18:31:54Z",
+    "any": true,
+    "summary": "Grok operational (was major outage); Grok: 1 incident(s) resolved",
+    "previous_checked_at": "2026-12-28T19:01:15Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -156,9 +101,17 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
+        "status_changed": {
+          "from": "major_outage",
+          "to": "operational"
+        },
         "incidents_started": [],
-        "incidents_resolved": []
+        "incidents_resolved": [
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Bot] Degraded agent performance requests on Default and Grok models"
+          }
+        ]
       }
     }
   }
