@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-28T17:30:57Z",
+  "scheduled_for": "2026-12-28T17:30:00Z",
+  "run": {
+    "trigger": "schedule",
+    "run_id": "52348118266",
+    "late": false,
+    "late_seconds": 57,
+    "missed_slots": [],
+    "missed_count": 0,
+    "collector_version": "1.0.0"
+  },
+  "providers": {
+    "anthropic": {
+      "id": "anthropic",
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "geeked_provider": "claude",
+      "models": {
+        "state": "unavailable",
+        "source": "https://api.anthropic.com/v1/models",
+        "error": "secret ANTHROPIC_API_KEY is not set",
+        "items": []
+      },
+      "status": {
+        "state": "ok",
+        "source": "https://status.claude.com/api/v2/summary.json",
+        "page_url": "https://status.claude.com",
+        "error": null,
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
+      }
+    },
+    "openai": {
+      "id": "openai",
+      "name": "ChatGPT",
+      "vendor": "OpenAI",
+      "geeked_provider": "openai",
+      "models": {
+        "state": "unavailable",
+        "source": "https://api.openai.com/v1/models",
+        "error": "secret OPENAI_API_KEY is not set",
+        "items": []
+      },
+      "status": {
+        "state": "ok",
+        "source": "https://status.openai.com/api/v2/summary.json",
+        "page_url": "https://status.openai.com",
+        "error": null,
+        "overall": "operational",
+        "summary": "All Systems Operational",
+        "incidents": [],
+        "affected_components": []
+      }
+    },
+    "xai": {
+      "id": "xai",
+      "name": "Grok",
+      "vendor": "xAI",
+      "geeked_provider": "xai",
+      "models": {
+        "state": "unavailable",
+        "source": "https://api.x.ai/v1/models",
+        "error": "secret XAI_API_KEY is not set",
+        "items": []
+      },
+      "status": {
+        "state": "ok",
+        "source": "https://status.x.ai/feed.xml",
+        "page_url": "https://status.x.ai",
+        "error": null,
+        "overall": "major_outage",
+        "summary": "6 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Build: Automations] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/automations/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          },
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Build: Cloud Agents] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/cloud-agents/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          },
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Build: Terminal UI] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/cursor-cli/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          },
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Build: cursor.com] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/cursor-com/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          },
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Build: Desktop] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/cursor-desktop/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          },
+          {
+            "id": "ps_c494e673ba959963",
+            "title": "[Grok Bot] Degraded agent performance requests on Default and Grok models",
+            "status": "active",
+            "impact": "critical",
+            "url": "https://status.x.ai/grok-bot/ps_c494e673ba959963",
+            "started_at": "2026-12-28T13:53:01Z",
+            "updated_at": "2026-12-28T13:53:01Z"
+          }
+        ],
+        "affected_components": []
+      }
+    }
+  },
+  "changes": {
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-28T17:01:43Z",
+    "providers": {
+      "anthropic": {
+        "models_added": [],
+        "models_removed": [],
+        "status_changed": null,
+        "incidents_started": [],
+        "incidents_resolved": []
+      },
+      "openai": {
+        "models_added": [],
+        "models_removed": [],
+        "status_changed": null,
+        "incidents_started": [],
+        "incidents_resolved": []
+      },
+      "xai": {
+        "models_added": [],
+        "models_removed": [],
+        "status_changed": null,
+        "incidents_started": [],
+        "incidents_resolved": []
+      }
+    }
+  }
+}
