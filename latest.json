@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-28T19:31:22Z",
-  "scheduled_for": "2026-12-28T19:30:00Z",
+  "checked_at": "2026-12-28T20:01:19Z",
+  "scheduled_for": "2026-12-28T20:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52369246606",
+    "run_id": "52374408606",
     "late": false,
-    "late_seconds": 82,
+    "late_seconds": 79,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -80,9 +80,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok operational (was major outage); Grok: 1 incident(s) resolved",
-    "previous_checked_at": "2026-12-28T19:01:15Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-28T19:31:22Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -101,17 +101,9 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "major_outage",
-          "to": "operational"
-        },
+        "status_changed": null,
         "incidents_started": [],
-        "incidents_resolved": [
-          {
-            "id": "ps_c494e673ba959963",
-            "title": "[Grok Bot] Degraded agent performance requests on Default and Grok models"
-          }
-        ]
+        "incidents_resolved": []
       }
     }
   }
