@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-29T14:01:31Z",
-  "scheduled_for": "2026-12-29T14:00:00Z",
+  "checked_at": "2026-12-29T14:31:27Z",
+  "scheduled_for": "2026-12-29T14:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52536520179",
+    "run_id": "52541976443",
     "late": false,
-    "late_seconds": 91,
+    "late_seconds": 87,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -82,7 +82,7 @@
   "changes": {
     "any": false,
     "summary": "no changes",
-    "previous_checked_at": "2026-12-29T13:31:13Z",
+    "previous_checked_at": "2026-12-29T14:01:31Z",
     "providers": {
       "anthropic": {
         "models_added": [],
