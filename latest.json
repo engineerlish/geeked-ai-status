@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T18:01:44Z",
-  "scheduled_for": "2026-12-31T18:00:00Z",
+  "checked_at": "2026-12-31T18:31:24Z",
+  "scheduled_for": "2026-12-31T18:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "53013215159",
+    "run_id": "53017486677",
     "late": false,
-    "late_seconds": 104,
+    "late_seconds": 84,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -38,7 +38,7 @@
             "impact": "minor",
             "url": "https://stspg.io/zl2sv0ql20c3",
             "started_at": "2026-12-31T17:31:41Z",
-            "updated_at": "2026-12-31T17:31:41Z"
+            "updated_at": "2026-12-31T18:21:26Z"
           }
         ],
         "affected_components": [
@@ -95,23 +95,15 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Claude degraded (was operational); Claude: 1 new incident(s)",
-    "previous_checked_at": "2026-12-31T17:31:15Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-31T18:01:44Z",
     "providers": {
       "anthropic": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "69zc2j27fhhf",
-            "title": "Some purchases in the Claude iOS app failed or were delayed"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       },
       "openai": {
