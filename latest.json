@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T16:01:35Z",
-  "scheduled_for": "2026-12-31T16:00:00Z",
+  "checked_at": "2026-12-31T16:30:48Z",
+  "scheduled_for": "2026-12-31T16:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52995582469",
+    "run_id": "52999995058",
     "late": false,
-    "late_seconds": 95,
+    "late_seconds": 48,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -99,9 +99,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2026-12-31T15:31:19Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2026-12-31T16:01:35Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -120,16 +120,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_1766138a27a90285",
-            "title": "[Grok: grok.com] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
