@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T15:31:19Z",
-  "scheduled_for": "2026-12-31T15:30:00Z",
+  "checked_at": "2026-12-31T16:01:35Z",
+  "scheduled_for": "2026-12-31T16:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "52991118097",
+    "run_id": "52995582469",
     "late": false,
-    "late_seconds": 79,
+    "late_seconds": 95,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -72,17 +72,36 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "degraded",
+        "summary": "2 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_1766138a27a90285",
+            "title": "[Grok Build: Terminal UI] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/cursor-cli/ps_1766138a27a90285",
+            "started_at": "2026-12-31T15:54:14Z",
+            "updated_at": "2026-12-31T15:54:14Z"
+          },
+          {
+            "id": "ps_1766138a27a90285",
+            "title": "[Grok: grok.com] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/grok-com/ps_1766138a27a90285",
+            "started_at": "2026-12-31T15:54:14Z",
+            "updated_at": "2026-12-31T15:54:14Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2026-12-31T15:01:34Z",
+    "any": true,
+    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2026-12-31T15:31:19Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -101,8 +120,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_1766138a27a90285",
+            "title": "[Grok: grok.com] Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool"
+          }
+        ],
         "incidents_resolved": []
       }
     }
