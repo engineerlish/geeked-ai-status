@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T21:31:11Z",
-  "scheduled_for": "2027-01-01T21:30:00Z",
+  "checked_at": "2027-01-01T22:01:28Z",
+  "scheduled_for": "2027-01-01T22:00:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "53202665006",
+    "run_id": "53206197229",
     "late": false,
-    "late_seconds": 71,
+    "late_seconds": 88,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -72,17 +72,27 @@
         "source": "https://status.x.ai/feed.xml",
         "page_url": "https://status.x.ai",
         "error": null,
-        "overall": "operational",
-        "summary": "All systems operational",
-        "incidents": [],
+        "overall": "degraded",
+        "summary": "1 active incident(s)",
+        "incidents": [
+          {
+            "id": "ps_b5963b32325aa6ec",
+            "title": "[Grok: Grok in X] Some Grok replies on X are delayed or missing",
+            "status": "active",
+            "impact": "minor",
+            "url": "https://status.x.ai/grok-in-x/ps_b5963b32325aa6ec",
+            "started_at": "2027-01-01T21:44:23Z",
+            "updated_at": "2027-01-01T21:44:23Z"
+          }
+        ],
         "affected_components": []
       }
     }
   },
   "changes": {
-    "any": false,
-    "summary": "no changes",
-    "previous_checked_at": "2027-01-01T21:01:12Z",
+    "any": true,
+    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
+    "previous_checked_at": "2027-01-01T21:31:11Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -101,8 +111,16 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": null,
-        "incidents_started": [],
+        "status_changed": {
+          "from": "operational",
+          "to": "degraded"
+        },
+        "incidents_started": [
+          {
+            "id": "ps_b5963b32325aa6ec",
+            "title": "[Grok: Grok in X] Some Grok replies on X are delayed or missing"
+          }
+        ],
         "incidents_resolved": []
       }
     }
