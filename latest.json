@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T22:01:28Z",
-  "scheduled_for": "2027-01-01T22:00:00Z",
+  "checked_at": "2027-01-01T22:31:03Z",
+  "scheduled_for": "2027-01-01T22:30:00Z",
   "run": {
     "trigger": "schedule",
-    "run_id": "53206197229",
+    "run_id": "53209721600",
     "late": false,
-    "late_seconds": 88,
+    "late_seconds": 63,
     "missed_slots": [],
     "missed_count": 0,
     "collector_version": "1.0.0"
@@ -90,9 +90,9 @@
     }
   },
   "changes": {
-    "any": true,
-    "summary": "Grok degraded (was operational); Grok: 1 new incident(s)",
-    "previous_checked_at": "2027-01-01T21:31:11Z",
+    "any": false,
+    "summary": "no changes",
+    "previous_checked_at": "2027-01-01T22:01:28Z",
     "providers": {
       "anthropic": {
         "models_added": [],
@@ -111,16 +111,8 @@
       "xai": {
         "models_added": [],
         "models_removed": [],
-        "status_changed": {
-          "from": "operational",
-          "to": "degraded"
-        },
-        "incidents_started": [
-          {
-            "id": "ps_b5963b32325aa6ec",
-            "title": "[Grok: Grok in X] Some Grok replies on X are delayed or missing"
-          }
-        ],
+        "status_changed": null,
+        "incidents_started": [],
         "incidents_resolved": []
       }
     }
